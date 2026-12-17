@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Caso de estudio de Fantasy Overlay, producto deportivo digital y desarrollo asistido por IA generativa. Demostración ficticia independiente.">
+  <title>Fantasy Overlay | Álvaro Rodríguez</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#inicio" aria-label="Fantasy Overlay, inicio"><span class="symbol" aria-hidden="true"></span>FANTASY <span class="brand-muted">OVERLAY</span></a>
+    <nav aria-label="Navegación principal"><a href="#demo">Demo</a><a href="#proceso">Proceso</a><a href="#evidencia">Diseño</a><a href="https://github.com/alvarorodriguezpe96-ui/fantasy-overlay-portfolio">Código ↗</a></nav>
+  </header>
+  <main id="inicio">
+    <section class="hero page">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> ÁLVARO RODRÍGUEZ · PRODUCTO DEPORTIVO DIGITAL</p>
+        <h1>Tu partido.<br> <em>Tu marcador.</em></h1>
+        <p class="lead">Una experiencia de fantasy football que mantiene el enfrentamiento a la vista. Concebida para Apple TV e iPad y desarrollada con un flujo asistido por IA generativa.</p>
+        <a class="primary-link" href="#demo">Explorar demostración <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-visual" aria-label="Captura del marcador de demostración del producto">
+        <img src="assets/ipad-scoreboard.png" alt="Marcador nativo con North y South, puntuaciones y proyecciones ficticias">
+        <span class="image-label">CAPTURA DEL PRODUCTO · DATOS FICTICIOS</span>
+      </div>
+    </section>
+    <section id="demo" class="demo-section page">
+      <div class="section-intro"><div><p class="eyebrow">PRUÉBALO</p><h2>El enfrentamiento, en una sola vista.</h2></div><p>Simulación interactiva local. Cambia la presentación y reproduce una secuencia de puntuaciones ficticias.</p></div>
+      <div class="workspace">
+        <div class="workspace-top">
+          <div class="mode-buttons" role="group" aria-label="Presentación del marcador">
+            <button type="button" data-mode="micro" aria-pressed="false">Micro</button>
+            <button type="button" data-mode="compact" aria-pressed="false">Compacta</button>
+            <button type="button" data-mode="dashboard" aria-pressed="true">Dashboard</button>
+          </div>
+          <span class="demo-badge"><span class="dot"></span> DEMO · DATOS FICTICIOS</span>
+        </div>
+        <div id="scoreboard" class="scoreboard dashboard" aria-label="Marcador de demostración">
+          <div class="match-meta"><span>Sunday League · Semana 5</span><span id="round">Jugada 0 / 6</span></div>
+          <div class="teams">
+            <article id="home-card" class="team home leading">
+              <div class="team-heading"><span class="team-mark" aria-hidden="true">N</span><h3>North Stars</h3></div>
+              <p class="score" id="home-score">112.40</p>
+              <div class="details"><div><span>Proyección</span><strong>126.80</strong></div><div><span>Por jugar</span><strong id="home-remaining">3</strong></div></div>
+              <div class="team-status" id="home-status">En ventaja</div>
+            </article>
+            <article id="away-card" class="team away">
+              <div class="team-heading"><span class="team-mark" aria-hidden="true">S</span><h3>South Squad</h3></div>
+              <p class="score" id="away-score">108.70</p>
+              <div class="details"><div><span>Proyección</span><strong>121.20</strong></div><div><span>Por jugar</span><strong id="away-remaining">2</strong></div></div>
+              <div class="team-status" id="away-status">En juego</div>
+            </article>
+          </div>
+          <p class="match-difference" id="difference">North Stars lidera por 3.70 puntos</p>
+        </div>
+        <div class="controls">
+          <div class="action-buttons"><button type="button" id="next" class="primary-button">Siguiente jugada</button><button type="button" id="play">Reproducir</button><button type="button" id="reset">Reiniciar</button></div>
+          <div class="simulation-info" role="status" aria-live="polite"><span id="message">Listo para iniciar la secuencia.</span></div>
+        </div>
+      </div>
+      <p class="caption">Esta adaptación web no conecta con ligas, cuentas reales ni retransmisiones. PiP nativo no se reproduce en el navegador.</p>
+    </section>
+    <section id="proceso" class="page case-section">
+      <div class="section-intro"><div><p class="eyebrow">DEL CONCEPTO A LA ENTREGA</p><h2>Diseño dirigido por personas.<br> Desarrollo acelerado por IA.</h2></div><p>Un proceso de producto que combina creatividad, prototipado técnico, revisión y validación.</p></div>
+      <div class="process-grid">
+        <article><span class="phase">01</span><h3>Concepto</h3><p>Identificar la fricción de consultar estadísticas fantasy mientras se sigue un encuentro deportivo.</p></article>
+        <article><span class="phase">02</span><h3>Diseño</h3><p>Iterar jerarquía visual, variantes del marcador, contraste, legibilidad y navegación según pantalla.</p></article>
+        <article><span class="phase">03</span><h3>Construcción</h3><p>Usar IA generativa en prototipos, código, refactorización, pruebas y documentación; revisar los resultados contra requisitos.</p></article>
+        <article><span class="phase">04</span><h3>Validación</h3><p>Comprobar datos, actualización, fallos y recuperación HLS; diferenciar simulaciones, compilaciones y pruebas físicas.</p></article>
+      </div>
+      <div class="contribution"><div><p class="eyebrow">MI APORTACIÓN</p><h3>Dirección del producto</h3><p>Definición del problema, experiencia de usuario, prioridades, criterios de aceptación y evaluación de las iteraciones.</p></div><div><p class="eyebrow">ASISTENCIA GENERATIVA</p><h3>Iteración y desarrollo</h3><p>Exploración de alternativas, código asistido, automatización de pruebas y documentación. La IA apoya el proceso; no sustituye la validación humana.</p></div></div>
+    </section>
+    <section id="evidencia" class="page case-section">
+      <div class="section-intro"><div><p class="eyebrow">DISEÑO Y EVIDENCIA</p><h2>Una experiencia adaptable.</h2></div><p>Capturas del proyecto nativo con información ficticia, no de la adaptación web.</p></div>
+      <div class="evidence-grid">
+        <figure><img src="assets/ipad-scoreboard.png" alt="Marcador grande con puntos y proyecciones ficticias" loading="lazy"><figcaption>iPad · Marcador grande</figcaption></figure>
+        <figure><img src="assets/tvos-pip.png" alt="Comparación de marcador pequeño y grande en la interfaz de Apple TV" loading="lazy"><figcaption>Apple TV · Comparación de diseños PiP</figcaption></figure>
+      </div>
+      <div class="architecture"><h3>Arquitectura del producto</h3><div class="flow" aria-label="Datos de demo, API y render, FFmpeg y HLS, Apple TV e iPad"><span>Datos de demo</span><b aria-hidden="true">→</b><span>API y render</span><b aria-hidden="true">→</b><span>FFmpeg / HLS</span><b aria-hidden="true">→</b><span>Apple TV / iPad</span></div><p>La distribución interna y las pruebas realizadas no garantizan compatibilidad con todas las apps ni equivalen a un lanzamiento comercial. El código de este sitio está aislado del producto original.</p></div>
+    </section>
+  </main>
+  <footer class="page"><span>Fantasy Overlay · Álvaro Rodríguez</span><span>Proyecto independiente · Demostración con datos ficticios</span></footer>
+  <script type="module" src="demo.mjs"></script>
+</body>
+</html>
